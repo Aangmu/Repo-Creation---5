@@ -3,16 +3,23 @@ import React from "react";
 import useNotebook from "../controllers/useNotebook";
 import JournalPage from "./JournalPage";
 import SpiralBinding from "./SpiralBinding";
+import Navigation from "./Navigation";
 
 function Notebook({ pages }) {
   const {
-    currentPage,
-    nextPage,
-    previousPage,
-  } = useNotebook(pages.length);
+  currentPage,
+  nextPage,
+  previousPage,
+  goToPage,
+} = useNotebook(pages.length);
 
   return (
     <div className="notebook">
+        <Navigation
+      pages={pages}
+      currentPage={currentPage}
+      onNavigate={goToPage}
+    />
       <SpiralBinding />
       <JournalPage page={pages[currentPage]} />
 
