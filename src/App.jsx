@@ -3,20 +3,18 @@ import React, { useState } from "react";
 import Home from "./views/Home";
 import Notebook from "./components/Notebook";
 import { portfolioData } from "./models/portfolioData";
+import About from "./views/About";
 
 const pages = [
   {
     label: "01 — Introduction",
     title: portfolioData.about.heading,
     content: (
-      <>
-        <img
-          src={portfolioData.personal.profileImage}
-          alt={portfolioData.personal.name}
-          className="profile-image"
-        />
-        <p>{portfolioData.about.description}</p>
-      </>
+       <About
+      personal={portfolioData.personal}
+      about={portfolioData.about}
+    />
+
     ),
   },
 
