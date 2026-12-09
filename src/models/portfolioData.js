@@ -8,7 +8,7 @@ export const portfolioData = {
     location: "Kathmandu, Nepal",
     email: "padmaaangmu@gmail.com",
     linkedin: "https://www.linkedin.com/in/padma-aangmu-lama-6b2766347/",
-    profileImage: "/images/profile.jpg"
+    profileImage: "/images/profile.png"
   },
 
   // 2. About Me
