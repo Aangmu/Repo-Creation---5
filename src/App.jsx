@@ -4,6 +4,7 @@ import Home from "./views/Home";
 import Notebook from "./components/Notebook";
 import { portfolioData } from "./models/portfolioData";
 import About from "./views/About";
+import Education from "./views/Education";
 
 const pages = [
   {
@@ -22,16 +23,7 @@ const pages = [
     label: "02 — Education",
     title: "My Academic Journey",
     content: (
-      <div>
-        {portfolioData.education.map((item, index) => (
-          <section key={index}>
-            <h3>{item.qualification}</h3>
-            <p>{item.institution}</p>
-            <p>{item.location}</p>
-            <p>{item.duration}</p>
-          </section>
-        ))}
-      </div>
+    <Education education={portfolioData.education} />
     ),
   },
 
