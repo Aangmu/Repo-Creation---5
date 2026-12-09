@@ -10,11 +10,9 @@
   min-height: 600px;
   margin: 50px auto;
   padding: 40px 55px 40px 75px;
-
   background: #fffdf7;
   border: 1px solid #e8dfcf;
   border-radius: 8px;
-
   box-shadow:
     0 10px 30px rgba(70, 50, 30, 0.12),
     0 2px 5px rgba(70, 50, 30, 0.08);
@@ -36,7 +34,7 @@
 .page-label {
   display: block;
   margin-bottom: 20px;
-  color: #a47c61;
+  color: #82947b;
   font-size: 12px;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -44,15 +42,25 @@
 
 .journal-page h2 {
   margin-bottom: 25px;
-  color: #49382f;
+  color: #526b55;
   font-size: 32px;
   font-weight: 600;
 }
 
 .page-content {
-  color: #6c6259;
+  color: #71836d;
   font-size: 16px;
   line-height: 1.9;
+}
+
+.page-content h3,
+.page-content h4 {
+  color: #526b55;
+}
+
+.page-content p,
+.page-content li {
+  color: #71836d;
 }
 
 /* =================================
@@ -67,21 +75,19 @@
   margin-top: 30px;
 }
 
-.notebook-controls button,
-button {
+.notebook-controls button {
   padding: 10px 22px;
-  border: 1px solid #b99a80;
+  border: 1px solid #82947b;
   border-radius: 5px;
-  background: #f5eadc;
-  color: #604b3d;
+  background: #edf1e9;
+  color: #526b55;
   font-size: 14px;
   cursor: pointer;
   transition: background 0.3s ease, transform 0.3s ease;
 }
 
-.notebook-controls button:hover,
-button:hover {
-  background: #ead8c4;
+.notebook-controls button:hover {
+  background: #dce6d8;
   transform: translateY(-2px);
 }
 
@@ -92,8 +98,96 @@ button:hover {
 }
 
 .notebook-controls span {
-  color: #806b5c;
+  color: #71836d;
   font-size: 14px;
+}
+
+/* =================================
+   SPIRAL BINDING
+================================= */
+
+.spiral-binding {
+  position: absolute;
+  top: 20px;
+  left: -15px;
+  height: calc(100% - 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  z-index: 2;
+}
+
+.spiral-ring {
+  width: 30px;
+  height: 12px;
+  border: 3px solid #8b8178;
+  border-radius: 50%;
+  background: transparent;
+}
+
+/* =================================
+   JOURNAL NAVIGATION
+================================= */
+
+.journal-navigation {
+  margin: 25px 0;
+  padding: 20px;
+  background: #f1f4ed;
+  border: 1px solid #dce4d7;
+  border-radius: 6px;
+}
+
+.journal-navigation h3 {
+  margin-bottom: 15px;
+  color: #526b55;
+  font-size: 18px;
+}
+
+.journal-navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.journal-navigation li {
+  flex: 1 1 150px;
+}
+
+.journal-navigation button {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 5px;
+  padding: 12px;
+  text-align: left;
+  background: #fffdf7;
+  border: 1px solid #dce4d7;
+  border-radius: 5px;
+  color: #526b55;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.journal-navigation button.active {
+  background: #dce6d8;
+  border-color: #82947b;
+}
+
+.journal-navigation button:hover {
+  background: #e7ede2;
+}
+
+.journal-navigation button span:first-child {
+  font-size: 11px;
+  color: #82947b;
+}
+
+.journal-navigation button span:last-child {
+  font-size: 14px;
+  font-weight: 600;
 }
 
 /* =================================
@@ -144,92 +238,4 @@ button:hover {
     flex-wrap: wrap;
     gap: 10px;
   }
-}
-
-
-/* SPIRAL BINDING */
-
-.notebook {
-  position: relative;
-}
-
-.spiral-binding {
-  position: absolute;
-  top: 20px;
-  left: -15px;
-  height: calc(100% - 40px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  z-index: 2;
-}
-
-.spiral-ring {
-  width: 30px;
-  height: 12px;
-  border: 3px solid #8b8178;
-  border-radius: 50%;
-  background: transparent;
-}
-
-
-/* JOURNAL NAVIGATION */
-
-.journal-navigation {
-  margin: 25px 0;
-  padding: 20px;
-  background: #f8f1e7;
-  border: 1px solid #e8dfcf;
-  border-radius: 6px;
-}
-
-.journal-navigation h3 {
-  margin-bottom: 15px;
-  color: #604b3d;
-  font-size: 18px;
-}
-
-.journal-navigation ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
-
-.journal-navigation li {
-  flex: 1 1 150px;
-}
-
-.journal-navigation button {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  gap: 5px;
-  padding: 12px;
-  text-align: left;
-  background: #fffdf7;
-  border: 1px solid #e8dfcf;
-  border-radius: 5px;
-  color: #604b3d;
-}
-
-.journal-navigation button.active {
-  background: #ead8c4;
-  border-color: #b99a80;
-}
-
-.journal-navigation button:hover {
-  background: #f0e3d3;
-}
-
-.journal-navigation button span:first-child {
-  font-size: 11px;
-  color: #a47c61;
-}
-
-.journal-navigation button span:last-child {
-  font-size: 14px;
-  font-weight: 600;
 }
