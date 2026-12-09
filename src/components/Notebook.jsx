@@ -2,6 +2,7 @@
 import React from "react";
 import useNotebook from "../controllers/useNotebook";
 import JournalPage from "./JournalPage";
+import SpiralBinding from "./SpiralBinding";
 
 function Notebook({ pages }) {
   const {
@@ -12,6 +13,7 @@ function Notebook({ pages }) {
 
   return (
     <div className="notebook">
+      <SpiralBinding />
       <JournalPage page={pages[currentPage]} />
 
       <div className="notebook-controls">

@@ -1,0 +1,173 @@
+
+/* =================================
+   NOTEBOOK CONTAINER
+================================= */
+
+.notebook {
+  position: relative;
+  width: 85%;
+  max-width: 950px;
+  min-height: 600px;
+  margin: 50px auto;
+  padding: 40px 55px 40px 75px;
+
+  background: #fffdf7;
+  border: 1px solid #e8dfcf;
+  border-radius: 8px;
+
+  box-shadow:
+    0 10px 30px rgba(70, 50, 30, 0.12),
+    0 2px 5px rgba(70, 50, 30, 0.08);
+}
+
+/* =================================
+   JOURNAL PAGE
+================================= */
+
+.journal-page {
+  min-height: 480px;
+  padding: 35px;
+  background: #fffefb;
+  border: 1px solid #eee7da;
+  border-radius: 4px;
+  line-height: 1.8;
+}
+
+.page-label {
+  display: block;
+  margin-bottom: 20px;
+  color: #a47c61;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.journal-page h2 {
+  margin-bottom: 25px;
+  color: #49382f;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.page-content {
+  color: #6c6259;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =================================
+   NOTEBOOK CONTROLS
+================================= */
+
+.notebook-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.notebook-controls button,
+button {
+  padding: 10px 22px;
+  border: 1px solid #b99a80;
+  border-radius: 5px;
+  background: #f5eadc;
+  color: #604b3d;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.notebook-controls button:hover,
+button:hover {
+  background: #ead8c4;
+  transform: translateY(-2px);
+}
+
+.notebook-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.notebook-controls span {
+  color: #806b5c;
+  font-size: 14px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+  .notebook {
+    width: 92%;
+    min-height: 500px;
+    padding: 25px 20px;
+    margin: 25px auto;
+  }
+
+  .journal-page {
+    min-height: 400px;
+    padding: 25px 18px;
+  }
+
+  .journal-page h2 {
+    font-size: 26px;
+  }
+
+  .notebook-controls {
+    gap: 12px;
+  }
+
+  .notebook-controls button {
+    padding: 9px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .notebook {
+    width: 95%;
+    padding: 18px 12px;
+  }
+
+  .journal-page {
+    padding: 20px 14px;
+  }
+
+  .journal-page h2 {
+    font-size: 23px;
+  }
+
+  .notebook-controls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+
+/* SPIRAL BINDING */
+
+.notebook {
+  position: relative;
+}
+
+.spiral-binding {
+  position: absolute;
+  top: 20px;
+  left: -15px;
+  height: calc(100% - 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  z-index: 2;
+}
+
+.spiral-ring {
+  width: 30px;
+  height: 12px;
+  border: 3px solid #8b8178;
+  border-radius: 50%;
+  background: transparent;
+}
